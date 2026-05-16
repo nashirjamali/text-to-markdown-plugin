@@ -6,7 +6,7 @@
   "pricePerUsageWei": "100000000000000",
   "orbit": {
     "billing": true,
-    "pluginId": ""
+    "pluginId": "0x89025875cf7104d555d0ab4d29677efd667ab8ad361785f6ae4c9b7efabe8758"
   },
   "activation": {
     "onStartup": true
