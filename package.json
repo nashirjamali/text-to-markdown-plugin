@@ -1,0 +1,40 @@
+{
+  "name": "text-to-markdown-plugin",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "orbit:publish": "orbit-publish"
+  },
+  "dependencies": {
+    "@orbit-0g/sdk": "^0.1.25",
+    "@sinclair/typebox": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "openclaw": "latest",
+    "typescript": "latest"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.3.24-beta.2",
+      "minGatewayVersion": "2026.3.24-beta.2"
+    },
+    "build": {
+      "openclawVersion": "2026.3.24-beta.2",
+      "pluginSdkVersion": "2026.3.24-beta.2"
+    }
+  },
+  "keywords": [
+    "openclaw",
+    "plugin",
+    "orbit"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "text-to-markdown-plugin",
+  "name": "Text to markdown",
+  "description": "Text to markdown plugin",
+  "pricePerInstallWei": "0",
+  "pricePerUsageWei": "100000000000000",
+  "orbit": {
+    "billing": true,
+    "pluginId": ""
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "privateKey": {
+        "type": "string",
+        "description": "Wallet private key for Orbit billing (0x + 64 hex chars)"
+      }
+    }
+  }
+}
