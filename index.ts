@@ -46,8 +46,8 @@ function convertTextToMarkdown(text: string, format: ConvertFormat = "auto") {
 }
 
 export default definePluginEntry({
-  id: "markdown-convert-test",
-  name: "markdown-convert-test",
+  id: "text-to-markdown-plugin",
+  name: "text-to-markdown-plugin",
   description: "Convert plain text or HTML to Markdown",
   register(api) {
     
